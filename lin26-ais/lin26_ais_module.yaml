@@ -3,7 +3,7 @@
 # Stage the archive's data/models/ and data/posterior/ in the module-specific
 # input directory, preserving those two subdirectories.
 module_name: "lin26-ais"
-container_image: "ghcr.io/e-marshall/lin26-ais:sha-a2846d1" #"ghcr.io/perhapscalive/lin26-ais:0.1.0"
+container_image: "ghcr.io/perhapscalive/lin26-ais:0.1.0" 
 command: "main"
 uses_climate_file: true
 climate_file_required: true
@@ -70,19 +70,19 @@ arguments:
     - name: "mean-model-file"
       type: "file"
       source: "module_inputs.inputs.mean_model_file"
-      filename: "models/mean_model.pkl"
+      filename: "models/mean_model.json"
       help: "AISGBM mean emulator."
       mount: {volume: "module_specific_input", container_path: "/mnt/module_specific_in"}
     - name: "lower-model-file"
       type: "file"
       source: "module_inputs.inputs.lower_model_file"
-      filename: "models/lower_model.pkl"
+      filename: "models/lower_model.json"
       help: "AISGBM lower emulator."
       mount: {volume: "module_specific_input", container_path: "/mnt/module_specific_in"}
     - name: "upper-model-file"
       type: "file"
       source: "module_inputs.inputs.upper_model_file"
-      filename: "models/upper_model.pkl"
+      filename: "models/upper_model.json"
       help: "AISGBM upper emulator."
       mount: {volume: "module_specific_input", container_path: "/mnt/module_specific_in"}
     - name: "posterior-samples-file"
