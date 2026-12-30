@@ -1,7 +1,6 @@
-# Proposed facts-module-registry/lin26-ais/lin26_ais_module.yaml entry.
+#facts-module-registry/lin26-ais/lin26_ais_module.yaml entry.
 # Input data archive: https://zenodo.org/records/23668489/files/lin26-ais-inputs.tgz
-# Stage the archive's data/models/ and data/posterior/ in the module-specific
-# input directory, preserving those two subdirectories.
+# Stage the archive's models/ and posterior/ in the module specific input data directory (following instructions on fact-sealevel.github.io)
 module_name: "lin26-ais"
 container_image: "ghcr.io/perhapscalive/lin26-ais:0.1.0" 
 command: "main"
